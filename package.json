@@ -1,0 +1,33 @@
+{
+  "name": "playwright-typescript-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Playwright TypeScript automation demo project",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:debug": "npx playwright test --debug",
+    "test:email": "npm test && node utils/email-report.js || node utils/email-report.js",
+    "send-report": "node utils/email-report.js",
+    "report": "npx playwright show-report",
+    "codegen": "npx playwright codegen"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "automation",
+    "testing"
+  ],
+  "author": "Demo",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.0",
+    "@types/nodemailer": "^6.4.0",
+    "dotenv": "^16.3.0"
+  }
+}

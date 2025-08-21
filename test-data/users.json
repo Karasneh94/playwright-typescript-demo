@@ -1,0 +1,23 @@
+{
+  "validUsers": [
+    {
+      "username": "testuser1",
+      "password": "password123",
+      "email": "test1@example.com",
+      "fullName": "Test User One"
+    },
+    {
+      "username": "testuser2", 
+      "password": "password456",
+      "email": "test2@example.com",
+      "fullName": "Test User Two"
+    }
+  ],
+  "invalidUsers": [
+    {
+      "username": "invalid",
+      "password": "wrong",
+      "expectedError": "Invalid credentials"
+    }
+  ]
+}
